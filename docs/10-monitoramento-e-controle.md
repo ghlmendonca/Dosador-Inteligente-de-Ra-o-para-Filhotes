@@ -1,11 +1,5 @@
 # Plano de Contingência e Resposta à Crise — PetDose
 
-**Projeto:** Dosador Inteligente de Ração para Filhotes — PetDose  
-**Disciplina:** Gestão de Projetos Tecnológicos  
-**Tema:** Contingências e Simulação de Crise  
-**Documento:** `11-contingencias-e-crise.md`
-
-> **Nota sobre o cenário:** esta atividade utiliza uma crise hipotética para fins acadêmicos. Os valores de teste, custos adicionais e prazos apresentados como parte da simulação não representam medições reais do protótipo nem cotações comerciais.
 
 ## 1. Identificação do evento e diagnóstico
 
@@ -290,17 +284,6 @@ Foi considerado o seguinte comando:
 >
 > Não invente resultados de testes ou cotações. Diferencie os dados hipotéticos das informações confirmadas do projeto.
 
-### 5.1 Validação humana
-
-As sugestões da IA foram utilizadas como apoio à análise, mas a decisão final deverá ser avaliada pela equipe de desenvolvimento.
-
-Deverão ser verificados:
-
-- Compatibilidade dos componentes.
-- Condições reais de funcionamento do sensor.
-- Custos de aquisição e substituição.
-- Viabilidade das modificações mecânicas.
-- Resultados dos testes de precisão.
 
 A equipe continuará responsável pelas decisões técnicas e gerenciais.
 
