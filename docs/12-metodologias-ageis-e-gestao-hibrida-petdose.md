@@ -94,7 +94,7 @@ O Project Charter identifica **Gilmar como gerente do projeto** e também regist
 |---|---|---|
 | Product Owner | Representar necessidades dos usuários/tutores, ordenar o backlog e esclarecer prioridades do produto | Responsabilidade a designar pela equipe. Deve considerar feedback de usuários/tutores e requisitos aprovados. |
 | Scrum Master / facilitador | Facilitar os eventos, tornar impedimentos visíveis e ajudar a equipe a seguir o processo | Responsável a designar pela equipe a cada iteração. |
-| Developers | Planejar e executar o trabalho técnico, integrar os incrementos e garantir qualidade | Davi, Gilmar e Gustavo, conforme competências e disponibilidade confirmadas. |
+| Developers | Planejar e executar o trabalho técnico, integrar os incrementos e garantir qualidade | Gilmar |
 | Gerente do projeto | Coordenar o planejamento geral, custos, cronograma, riscos, comunicação, mudanças e documentação | Gilmar, conforme Project Charter. |
 
 Em uma equipe acadêmica pequena, uma pessoa pode acumular tarefas de facilitação e desenvolvimento. Isso deve ser combinado pela equipe e não elimina a necessidade de manter a matriz RACI e as aprovações formais.
