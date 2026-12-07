@@ -642,4 +642,137 @@ O backlog torna as entregas rastreáveis à EAP; o planejamento da iteração re
 
 A indisponibilidade simulada da balança demonstra que a equipe pode adaptar a ordem de execução sem mascarar uma falha de validação. A calibração permanece pendente até que exista instrumento de referência adequado, e qualquer alteração em orçamento, marcos ou requisitos aprovados deve seguir o processo formal de mudanças.
 
+---
+
+# 12. Sprint Review e Retrospectiva — PetDose
+
+## 12.1 Sprint Review — Sprint 1
+
+**Período planejado:** 06/12/2026 a 19/12/2026.
+
+**Objetivo da Sprint:**
+
+Integrar o ESP32 ao sistema de pesagem composto pela célula de carga e pelo módulo HX711, preparando a leitura e a calibração da quantidade de ração.
+
+### Situação das atividades
+
+| ID | Atividade | Responsável | Status |
+|---|---|---|---|
+| PB-01 | Definir interfaces elétricas e mapa de I/O | Davi | Em andamento |
+| PB-02 | Configurar ESP32 e firmware básico | Davi | A fazer |
+| PB-03 | Integrar célula de carga e HX711 | Gustavo | Bloqueado |
+| PB-06 | Calibrar célula de carga | Gustavo | Bloqueado |
+| PB-15 | Preparar roteiro de testes | Gilmar | Em andamento |
+| PB-13 | Documentação técnica e manual | Gilmar | A fazer |
+
+### Demonstração do incremento
+
+Foi realizada uma demonstração da organização do projeto no GitHub Projects, incluindo:
+
+- Organização das atividades no backlog.
+- Definição dos responsáveis.
+- Priorização das tarefas.
+- Planejamento da Sprint de duas semanas.
+- Controle de atividades simultâneas com WIP = 2.
+- Identificação e registro de impedimentos.
+
+Não foram apresentados resultados de testes físicos, pois as atividades de integração e calibração ainda não foram concluídas.
+
+### Dificuldades identificadas
+
+- Dependência de componentes eletrônicos para integração.
+- Necessidade de sincronizar atividades de hardware e firmware.
+- Dependência entre integração do sensor e calibração.
+- Indisponibilidade simulada da célula de carga e do HX711.
+
+### Decisões tomadas
+
+- Manter o escopo inicialmente aprovado.
+- Priorizar atividades independentes do sistema de pesagem.
+- Manter o limite WIP de duas atividades.
+- Reavaliar as atividades bloqueadas após a disponibilidade dos componentes.
+
+**Classificação:** revisão simulada para fins acadêmicos. A Sprint permanece em andamento.
+
+## 12.2 Simulação de bloqueio e mudança
+
+**Evento simulado:** indisponibilidade temporária da célula de carga e do módulo HX711.
+
+**Duração estimada:** três dias.
+
+### Impactos
+
+| Atividade | Impacto |
+|---|---|
+| PB-01 | Pode continuar normalmente. |
+| PB-02 | Pode avançar conforme as interfaces definidas. |
+| PB-03 | Bloqueada temporariamente. |
+| PB-06 | Bloqueada temporariamente. |
+| PB-13 | Pode continuar normalmente. |
+| PB-15 | Pode continuar normalmente. |
+
+### Resposta adotada
+
+A equipe decidiu reorganizar temporariamente a execução, priorizando as atividades que não dependem do conjunto de pesagem.
+
+Medidas propostas:
+
+1. Registrar o bloqueio na Issue PB-03.
+2. Verificar a disponibilidade de componentes reserva.
+3. Conferir a compatibilidade de eventuais substitutos.
+4. Avançar nas atividades independentes.
+5. Replanejar a integração e a calibração.
+
+### Análise de mudanças
+
+Neste cenário, não foi identificada necessidade imediata de alteração do escopo ou orçamento.
+
+Entretanto, caso o bloqueio ultrapasse a previsão e comprometa a data de conclusão aprovada, deverá ser aberta uma solicitação formal de mudança.
+
+**Classificação:** simulação acadêmica. Não representa uma indisponibilidade real de componentes.
+
+## 12.3 Sprint Retrospective — PetDose
+
+A retrospectiva tem como finalidade avaliar o processo de trabalho da equipe, identificar dificuldades e estabelecer melhorias para as próximas iterações.
+
+### Pontos positivos
+
+- Organização das tarefas no GitHub Projects.
+- Definição de responsáveis para as atividades.
+- Identificação das dependências entre hardware e software.
+- Utilização do limite WIP para controlar atividades simultâneas.
+- Registro dos impedimentos e das decisões tomadas.
+
+### Pontos que precisam melhorar
+
+- Antecipar a aquisição e disponibilidade dos componentes.
+- Melhorar o planejamento das atividades que dependem de hardware.
+- Acompanhar os bloqueios com maior frequência.
+- Fortalecer a comunicação entre os integrantes.
+- Registrar evidências durante o desenvolvimento das atividades.
+
+### Ação de melhoria para a próxima Sprint
+
+Implementar uma verificação da disponibilidade dos componentes antes do início de cada atividade que dependa de hardware.
+
+Também deverá ser realizado um acompanhamento periódico das atividades bloqueadas, com registro dos responsáveis e das providências necessárias.
+
+### Resultado esperado
+
+Melhorar a organização da equipe, reduzir impedimentos inesperados, aproveitar melhor a capacidade disponível e aumentar a previsibilidade das entregas.
+
+**Classificação:** retrospectiva simulada para fins acadêmicos.
+
+## 12.4 Lições aprendidas
+
+A aplicação da gestão híbrida no PetDose demonstra a importância de combinar planejamento antecipado com adaptação durante o desenvolvimento.
+
+O uso do GitHub Projects permitiu visualizar as atividades, acompanhar responsáveis, organizar prioridades e identificar bloqueios.
+
+A limitação WIP contribui para evitar o excesso de tarefas simultâneas, enquanto o planejamento por Sprints permite dividir o desenvolvimento em entregas menores e verificáveis.
+
+Conclui-se que a gestão híbrida é adequada ao PetDose porque o projeto possui atividades de hardware e segurança que exigem planejamento e validação formal, enquanto firmware, aplicativo e integração podem evoluir de maneira incremental.
+
+Os resultados técnicos deverão ser confirmados por testes reais antes da conclusão do protótipo.
+
 Assim, o PetDose passa a ter uma proposta de execução progressiva, transparente e verificável, preservando a governança e a responsabilidade técnica do projeto.
