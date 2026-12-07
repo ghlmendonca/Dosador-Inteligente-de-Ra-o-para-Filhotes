@@ -180,7 +180,11 @@ A visão de longo prazo do **Petdose** é evoluir de um dispositivo individual p
 
 > **Aviso Importante:** O algoritmo nutricional integrado a este sistema serve exclusivamente como uma **ferramenta de estimativa e automação**. Ele **não** substitui a consulta, diagnóstico ou prescrição de um médico veterinário qualificado.
 ```
+## 📊 Gerenciamento e Planejamento
 
+- [Quadro Kanban — PetDose](https://github.com/users/GilmarGarcia-186/projects/1/views/1)
+
+- [Planejamento das Sprints](https://github.com/users/GilmarGarcia-186/projects/1/views/1)
 ---
 
 O arquivo `README.md` foi gerado para documentar o repositório do seu projeto. Ele atende aos requisitos técnicos e às apresentações acadêmicas do trabalho. Se precisar de ajustes nos links, imagens ou diagramas adicionais, basta avisar!
