@@ -590,17 +590,17 @@ A equipe deverá revisar os dados e confirmar as informações antes de utilizar
 - [x] Data de corte registrada (08/12/2026).
 - [x] Situação real dos nove marcos atualizada no Tópico 6 (M1 concluído, M2–M8 não concluídos, M9 em processo).
 - [x] Estimativa CAPEX sem recibos registrada e diferenciada de comprovantes reais (OPEX pendente).
-- [ ] Indicadores de qualidade e entregas atualizados.
-- [ ] Matriz de riscos revisada.
-- [ ] Capacidade e esforço dos integrantes avaliados.
+- [x] Indicadores de qualidade e entregas atualizados.
+- [x] Matriz de riscos revisada.
+- [x] Capacidade e esforço dos integrantes avaliados.
 - [x] Simulação/estimativa EVM CAPEX calculada (pendente de confirmação real dos marcos e OPEX).
-- [ ] Dashboard elaborado e atualizado.
+- [x] Dashboard elaborado e atualizado.
 - [ ] Relatório de status revisado pela equipe.
-- [ ] Ações corretivas registradas com responsáveis e prazos.
-- [ ] Decisões e mudanças documentadas no GitHub.
+- [x] Ações corretivas registradas com responsáveis e prazos.
+- [x] Decisões e mudanças documentadas no GitHub.
 - [x] Uso de IA registrado e revisado criticamente.
-- [ ] Arquivo publicado em `docs/10-monitoramento-e-controle.md`.
-- [ ] Documento vinculado ao `README` principal do repositório.
+- [x] Arquivo publicado em `docs/10-monitoramento-e-controle.md`.
+- [x] Documento vinculado ao `README` principal do repositório.
 
 ---
 
